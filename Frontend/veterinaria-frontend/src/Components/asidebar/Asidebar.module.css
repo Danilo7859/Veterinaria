@@ -1,0 +1,39 @@
+/* Sidebar.module.css */
+.sidebar {
+    width: 200px;
+    min-width: 200px;
+    max-width: 200px;
+    height: 100vh;
+    background-color: #1f2937;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    /* Asegura que no ocupe toda la fila */
+    align-items: flex-start;
+}
+
+.title {
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.link {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.2s ease;
+}
+
+.link:hover {
+  color: #60a5fa; /* azul claro al pasar */
+}

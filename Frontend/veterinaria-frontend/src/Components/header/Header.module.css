@@ -1,0 +1,23 @@
+/* Header.module.css */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    background-color: #f3f4f6;
+    padding: 10px 20px;
+    position: relative; 
+}
+
+.logo {
+    position: absolute;
+    left: 20px; 
+    width: 126px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: bold;
+    color: #1f2937; 
+}
